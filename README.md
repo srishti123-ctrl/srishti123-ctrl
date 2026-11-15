@@ -139,13 +139,7 @@ I'm continuously learning and working on new projects. Stay tuned!
 
 <!-- ================= GITHUB TROPHIES ================= -->
 
-## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=srishti123-ctrl&theme=tokyonight&no-frame=true&margin-w=10" />
-</p>
-
----
 
 <!-- ================= CONNECT WITH ME ================= -->
 
